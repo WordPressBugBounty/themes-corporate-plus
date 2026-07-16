@@ -89,7 +89,7 @@ if ( ! function_exists( 'corporate_plus_default_slider' ) ) :
 			$bg_image_style .= 'background-image:url(' . esc_url( get_template_directory_uri() . '/assets/img/startup-slider.jpg' ) . ');background-repeat:no-repeat;background-size:cover;background-attachment:fixed;';
 		endif; // End header image check.
 		?>
-		<section id="at-banner-slider" class="home-fullscreen  at-parallax  full-screen-bg " style="<?php echo $bg_image_style; ?>">
+		<section id="at-banner-slider" class="home-fullscreen  at-parallax  full-screen-bg " style="<?php echo esc_attr( $bg_image_style ); ?>">
 			<div class="slide slide at-slide-wrap">
 				<ul class="text-slider at-featured-text-slider clearfix">
 					<li class="clearfix">
@@ -174,7 +174,7 @@ if ( ! function_exists( 'corporate_plus_display_text_slider' ) ) :
 					$bg_image_class  = ' at-parallax';
 				}
 				?>
-				<section id="at-banner-slider" class="home-fullscreen <?php echo $bg_image_class . ' num-' . $corporate_plus_feature_slider_image_only; ?> <?php echo $corporate_plus_fs_image_display_options; ?> " style="<?php echo $bg_image_style; ?>">
+				<section id="at-banner-slider" class="home-fullscreen <?php echo $bg_image_class . ' num-' . $corporate_plus_feature_slider_image_only; ?> <?php echo $corporate_plus_fs_image_display_options; ?> " style="<?php echo esc_attr( $bg_image_style ); ?>">
 					<div class="slide at-slide-wrap">
 						<ul class="text-slider at-featured-text-slider clearfix">
 							<?php
@@ -254,7 +254,7 @@ if ( ! function_exists( 'corporate_plus_display_image_slider' ) ) :
 		if ( ! empty( $corporate_plus_display_feature_slider_arrays ) ) {
 			$corporate_plus_slider_know_more_text = $corporate_plus_customizer_all_values['corporate-plus-slider-know-more-text'];
 			?>
-			<section id="at-banner-slider" class="home-fullscreen image-slider <?php echo $corporate_plus_fs_image_display_options; ?>">
+			<section id="at-banner-slider" class="home-fullscreen image-slider <?php echo esc_attr( $corporate_plus_fs_image_display_options ); ?>">
 				<div class="at-slide-wrap image-slider-wrapper">
 					<ul class="image-slider-container ">
 						<?php
@@ -269,7 +269,7 @@ if ( ! function_exists( 'corporate_plus_display_image_slider' ) ) :
 								$bg_image_style = 'background-image:url(' . esc_url( $corporate_plus_fs_image ) . ');background-repeat:no-repeat;background-size:cover;background-position:center;';
 							}
 							?>
-							<li style="<?php echo $bg_image_style; ?>">
+							<li style="<?php echo esc_attr( $bg_image_style ); ?>">
 								<div class="at-overlay">
 									<?php
 									if ( 'responsive-img' == $corporate_plus_fs_image_display_options ) {

@@ -45,13 +45,13 @@ if ( ! class_exists( 'Corporate_plus_featured' ) ) {
             $button_url = esc_url( $instance[ 'button_url' ] );
             ?>
             <p>
-                <label for="<?php echo $this->get_field_id( 'unique_id' ); ?>"><?php _e( 'Section ID', 'corporate-plus' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'unique_id' ); ?>" name="<?php echo $this->get_field_name( 'unique_id' ); ?>" type="text" value="<?php echo $unique_id; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>"><?php _e( 'Section ID', 'corporate-plus' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'unique_id' ) ); ?>" type="text" value="<?php echo $unique_id; ?>" />
                 <br />
                 <small><?php _e('Enter a Unique Section ID. You can use this ID in Menu item for enabling One Page Menu.','corporate-plus')?></small>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id('bg_image'); ?>">
+                <label for="<?php echo esc_attr( $this->get_field_id( 'bg_image' ) ); ?>">
                     <?php _e( 'Select Background Image', 'corporate-plus' ); ?>:
                 </label>
                 <?php
@@ -63,25 +63,25 @@ if ( ! class_exists( 'Corporate_plus_featured' ) ) {
                 <span class="img-preview-wrap" <?php echo  $corporate_plus_display_none ; ?>>
                     <img class="widefat" src="<?php echo esc_url( $bg_image ); ?>" alt="<?php _e( 'Image preview', 'corporate-plus' ); ?>"  />
                 </span><!-- .img-preview-wrap -->
-                <input type="text" class="widefat" name="<?php echo $this->get_field_name('bg_image'); ?>" id="<?php echo $this->get_field_id('bg_image'); ?>" value="<?php echo esc_url( $bg_image ); ?>" />
+                <input type="text" class="widefat" name="<?php echo esc_attr( $this->get_field_name( 'bg_image' ) ); ?>" id="<?php echo esc_attr( $this->get_field_id( 'bg_image' ) ); ?>" value="<?php echo esc_url( $bg_image ); ?>" />
                 <input type="button" value="<?php _e( 'Upload Image', 'corporate-plus' ); ?>" class="button media-image-upload" data-title="<?php _e( 'Select Background Image','corporate-plus'); ?>" data-button="<?php _e( 'Select Background Image','corporate-plus'); ?>"/>
                 <input type="button" value="<?php _e( 'Remove Image', 'corporate-plus' ); ?>" class="button media-image-remove" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'title' ); ?>"><?php _e( 'Title', 'corporate-plus' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'title' ); ?>" name="<?php echo $this->get_field_name( 'title' ); ?>" type="text" value="<?php echo $title; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>"><?php _e( 'Title', 'corporate-plus' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'title' ) ); ?>" type="text" value="<?php echo $title; ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'sub_title' ); ?>"><?php _e( 'Description', 'corporate-plus' ); ?>:</label>
-                <textarea class="widefat" rows="5" cols="15" id="<?php echo $this->get_field_id( 'sub_title' ); ?>" name="<?php echo $this->get_field_name( 'sub_title' ); ?>"><?php echo $sub_title; ?></textarea>
+                <label for="<?php echo esc_attr( $this->get_field_id( 'sub_title' ) ); ?>"><?php _e( 'Description', 'corporate-plus' ); ?>:</label>
+                <textarea class="widefat" rows="5" cols="15" id="<?php echo esc_attr( $this->get_field_id( 'sub_title' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'sub_title' ) ); ?>"><?php echo $sub_title; ?></textarea>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'button_text' ); ?>"><?php _e( 'Button Text', 'corporate-plus' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'button_text' ); ?>" name="<?php echo $this->get_field_name( 'button_text' ); ?>" type="text" value="<?php echo $button_text; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'button_text' ) ); ?>"><?php _e( 'Button Text', 'corporate-plus' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'button_text' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'button_text' ) ); ?>" type="text" value="<?php echo esc_html( $button_text ); ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'button_url' ); ?>"><?php _e( 'Button Link Url', 'corporate-plus' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'button_url' ); ?>" name="<?php echo $this->get_field_name( 'button_url' ); ?>" type="text" value="<?php echo $button_url; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'button_url' ) ); ?>"><?php _e( 'Button Link Url', 'corporate-plus' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'button_url' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'button_url' ) ); ?>" type="text" value="<?php echo $button_url; ?>" />
             </p>
             <?php
         }
@@ -153,7 +153,7 @@ if ( ! class_exists( 'Corporate_plus_featured' ) ) {
                 $bg_image_class = 'at-parallax';
             }
             ?>
-            <section id="<?php echo $unique_id;?>" class="<?php echo $bg_image_class; ?>" style="<?php echo $bg_image_style; ?>">
+            <section id="<?php echo esc_attr( $unique_id ); ?>" class="<?php echo esc_attr( $bg_image_class ); ?>" style="<?php echo esc_attr( $bg_image_style ); ?>">
                 <div class="featured-section">
                     <div class="at-overlay">
                         <div class="container">
@@ -174,8 +174,8 @@ if ( ! class_exists( 'Corporate_plus_featured' ) ) {
                             if( !empty( $button_url )){
                                 ?>
                                 <div class="at-btn-wrap <?php echo esc_attr( $init_animate_content )?>">
-                                    <a class="btn btn-primary" href="<?php echo $button_url;?>">
-	                                    <?php echo $button_text; ?>
+                                    <a class="btn btn-primary" href="<?php echo esc_url( $button_url ); ?>">
+	                                    <?php echo esc_html( $button_text ); ?>
                                     </a>
                                 </div>
                                 <?php

@@ -101,6 +101,8 @@ require_once get_template_directory() . '/acmethemes/gutenberg/gutenberg-init.ph
 
 /*themes info*/
 if ( is_admin() ) {
+add_action('init', function() {
     require_once get_template_directory() . '/acmethemes/at-theme-info/class-at-theme-info.php';
+    });
     require_once get_template_directory() . '/acmethemes/admin-notice/class-admin-notice-handler.php';
 }

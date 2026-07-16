@@ -2,12 +2,12 @@
 
 Contributors: acmethemes
 Tags: e-commerce, portfolio, education, one-column, two-columns, three-columns, four-columns, left-sidebar, right-sidebar, custom-background, custom-colors, custom-menu, custom-logo, footer-widgets, featured-images, full-width-template, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready, wide-blocks
-Requires at least : 5.0
-Tested up to : 6.8
-Requires PHP: 5.6.20
-Stable tag : 3.1.0
-License : GPLv2 or later
-License URI : http://www.gnu.org/licenses/gpl-2.0.html
+Requires at least: 6.6
+Tested up to: 7.0
+Requires PHP: 7.4
+Stable tag: 4.0.0
+License: GPLv2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 Corporate Plus is a professional-looking multi-purpose WordPress theme.
 
@@ -53,6 +53,10 @@ The exceptions to license are as follows:
 * contact-bg : https://pixabay.com/en/continents-earth-globe-global-695189/  License CC0 Public Domain
 
 == Change log ==
+
+= 4.0.0 - Jul 14 2026 =
+* Updated: WordPress 7.0 compatibility
+* Updated: Requires PHP 7.4
 
 = 3.1.0 - Apr 20 2025 =
 * Added: Tested with the latest WordPress.
@@ -216,3 +220,13 @@ The exceptions to license are as follows:
 2. Set Thumbnail size 500*280, Medium size 690*400, Large size 840*480
 3. Also, check this 'Crop thumbnail to exact dimensions (normally thumbnails are proportional)''
 3. Click Save Changes
+
+== Installation ==
+
+1. Download the theme zip file.
+2. In your Admin Dashboard go to Appearance > Themes.
+3. Click on the Add New button.
+4. Click Upload Plugin and then click Choose File.
+5. Select the downloaded zip file and click Install Now.
+6. After installation, click Activate.
+

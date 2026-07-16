@@ -72,17 +72,17 @@ if ( ! class_exists( 'corporate_plus_posts_col' ) ) {
 	        $button_url = esc_url( $instance[ 'button_url' ] );
             ?>
             <p>
-                <label for="<?php echo $this->get_field_id( 'unique_id' ); ?>"><?php _e( 'Section ID', 'corporate-plus' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'unique_id' ); ?>" name="<?php echo $this->get_field_name( 'unique_id' ); ?>" type="text" value="<?php echo $unique_id; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>"><?php _e( 'Section ID', 'corporate-plus' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'unique_id' ) ); ?>" type="text" value="<?php echo $unique_id; ?>" />
                 <br />
                 <small><?php _e('Enter a Unique Section ID. You can use this ID in Menu item for enabling One Page Menu.','corporate-plus')?></small>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'title' ); ?>"><?php _e( 'Title', 'corporate-plus' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'title' ); ?>" name="<?php echo $this->get_field_name( 'title' ); ?>" type="text" value="<?php echo $title; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>"><?php _e( 'Title', 'corporate-plus' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'title' ) ); ?>" type="text" value="<?php echo $title; ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id('corporate_plus_cat_id'); ?>"><?php _e('Select Category', 'corporate-plus'); ?></label>
+                <label for="<?php echo esc_attr( $this->get_field_id( 'corporate_plus_cat_id' ) ); ?>"><?php _e('Select Category', 'corporate-plus'); ?></label>
                 <?php
                 $corporate_plus_dropown_cat = array(
                     'show_option_none'   => __('From Recent Posts','corporate-plus'),
@@ -103,16 +103,16 @@ if ( ! class_exists( 'corporate_plus_posts_col' ) ) {
                 ?>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'post_number' ); ?>"><?php _e( 'Post Number', 'corporate-plus' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'post_number' ); ?>" name="<?php echo $this->get_field_name( 'post_number' ); ?>" type="number" value="<?php echo $post_number; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'post_number' ) ); ?>"><?php _e( 'Post Number', 'corporate-plus' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'post_number' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'post_number' ) ); ?>" type="number" value="<?php echo $post_number; ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'button_text' ); ?>"><?php _e( 'Button Text', 'corporate-plus' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'button_text' ); ?>" name="<?php echo $this->get_field_name( 'button_text' ); ?>" type="text" value="<?php echo $button_text; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'button_text' ) ); ?>"><?php _e( 'Button Text', 'corporate-plus' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'button_text' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'button_text' ) ); ?>" type="text" value="<?php echo esc_html( $button_text ); ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'button_url' ); ?>"><?php _e( 'Button Link Url', 'corporate-plus' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'button_url' ); ?>" name="<?php echo $this->get_field_name( 'button_url' ); ?>" type="text" value="<?php echo $button_url; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'button_url' ) ); ?>"><?php _e( 'Button Link Url', 'corporate-plus' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'button_url' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'button_url' ) ); ?>" type="text" value="<?php echo $button_url; ?>" />
             </p>
             <?php
         }
@@ -258,7 +258,7 @@ if ( ! class_exists( 'corporate_plus_posts_col' ) ) {
                                     </div>
                                 </div>
                                 <?php
-                                echo $clearfix;
+                                echo esc_attr( $clearfix );
                                 $i++;
                             endwhile;
                         endif;
@@ -266,8 +266,8 @@ if ( ! class_exists( 'corporate_plus_posts_col' ) ) {
                             ?>
                             <div class="clearfix"></div>
                             <div class="at-btn-wrap">
-                                <a class="btn btn-primary" href="<?php echo $button_url;?>">
-	                                <?php echo $button_text; ?>
+                                <a class="btn btn-primary" href="<?php echo esc_url( $button_url ); ?>">
+	                                <?php echo esc_html( $button_text ); ?>
                                 </a>
                             </div>
                             <?php

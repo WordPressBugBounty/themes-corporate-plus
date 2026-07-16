@@ -12,8 +12,6 @@
 if ( ! function_exists( 'corporate_plus_commment_list' ) ) :
 
 	function corporate_plus_commment_list( $comment, $args, $depth ) {
-
-		extract( $args, EXTR_SKIP );
 		if ( 'div' == $args['style'] ) {
 			$tag       = 'div';
 			$add_below = 'comment';
@@ -22,7 +20,7 @@ if ( ! function_exists( 'corporate_plus_commment_list' ) ) :
 			$add_below = 'div-comment';
 		}
 		?>
-		<<?php echo $tag; ?>
+		<<?php echo esc_html( $tag ); ?>
 		<?php comment_class( empty( $args['has_children'] ) ? '' : 'parent' ); ?> id="comment-<?php comment_ID(); ?>">
 		<?php if ( 'div' != $args['style'] ) : ?>
 			<div id="div-comment-<?php comment_ID(); ?>" class="comment-body clearfix">

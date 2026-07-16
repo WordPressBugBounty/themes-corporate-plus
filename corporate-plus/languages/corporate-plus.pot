@@ -1,789 +1,836 @@
-# Copyright (C) 2016-2018 the Acme Themes
+# Copyright (C) 2026 acmethemes
 # This file is distributed under the GNU General Public License v2 or later.
-
 msgid ""
 msgstr ""
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
-"Project-Id-Version: Corporate Plus\n"
-"POT-Creation-Date: 2019-01-22 23:14+0545\n"
-"PO-Revision-Date: 2019-01-22 23:13+0545\n"
-"Last-Translator: \n"
-"Language-Team: \n"
+"Project-Id-Version: Corporate Plus 4.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/corporate-plus\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 1.8.8\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-WPHeader: style.css\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
-"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: *.js\n"
+"POT-Creation-Date: 2026-07-16T12:26:37+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: corporate-plus\n"
+
+#. Theme Name of the theme
+#: style.css
+#: acmethemes/at-theme-info/class-at-theme-info.php:1302
+msgid "Corporate Plus"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://www.acmethemes.com/themes/corporate-plus"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Corporate Plus is a professional-looking multi-purpose WordPress theme. It is a simple, attractive and responsive theme with lots of theme options which helps the user to easily customize the theme.  Corporate plus theme is also a one-page ready theme, you can easily design this theme on one-page sites too. It includes unique slider section, about section, service section, parallax section, blog section and contact section. Besides, this theme has footer widgets, full screen and responsive slider, sticky menu and many more. Corporate Plus is WooCommerce compatible theme, now you can easily sell your products online. This theme is fully widgetized, so it is easier to operate. If you want to head start by installing demo content it is available through Acme Demo Setup plugin. The code/setup is easy to customize and extend by various hooks offered in the build. This is the ideal WordPress theme for anyone looking to spice-up their site. This theme is child theme ready, cross-browser compatible, responsive and SEO friendly theme.  Support Forum: https://www.acmethemes.com/supports/ Demo: http://www.demo.acmethemes.com/corporate-plus/"
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "acmethemes"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.acmethemes.com/"
+msgstr ""
 
 #: 404.php:15
 msgid "Oops! That page can&rsquo;t be found."
 msgstr ""
 
 #: 404.php:28
-msgid ""
-"It looks like nothing was found at this location. Maybe try one of the links "
-"below or a search?"
+msgid "It looks like nothing was found at this location. Maybe try one of the links below or a search?"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:53
-#: acmethemes/at-theme-info/class-at-theme-info.php:71
+#: acmethemes/admin-notice/class-admin-notice-handler.php:125
+msgid "Processing..."
+msgstr ""
+
+#: acmethemes/admin-notice/class-admin-notice-handler.php:146
+msgid "Action failed. Please refresh the page and retry."
+msgstr ""
+
+#: acmethemes/admin-notice/class-admin-notice-handler.php:150
+msgid "Cheatin&#8217; huh?"
+msgstr ""
+
+#: acmethemes/admin-notice/class-admin-notice-handler.php:174
+msgid "Dismiss"
+msgstr ""
+
+#: acmethemes/admin-notice/class-admin-notice-handler.php:177
+msgid "Corporate"
+msgstr ""
+
+#. translators: 1: welcome page link starting html tag, 2: welcome page link ending html tag.
+#: acmethemes/admin-notice/class-admin-notice-handler.php:183
 #, php-format
-msgid ""
-"Welcome! Thank you for choosing %1$s! To fully take advantage of the best "
-"our theme can offer please make sure you visit our %2$swelcome page%3$s."
+msgid "Welcome! Thank you for choosing %1$s! To fully take advantage of the best our theme can offer, please make sure you visit our %2$swelcome page%3$s."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:53
-#: acmethemes/at-theme-info/class-at-theme-info.php:71
+#: acmethemes/admin-notice/class-admin-notice-handler.php:187
+#: acmethemes/at-theme-info/class-at-theme-info.php:685
+msgid "Clicking the button below will install and activate the Advanced Import plugin."
+msgstr ""
+
+#: acmethemes/admin-notice/class-admin-notice-handler.php:189
+#: acmethemes/admin-notice/class-admin-notice-handler.php:190
+msgid "Get started with Corporate"
+msgstr ""
+
+#: acmethemes/admin-notice/class-admin-notice-handler.php:224
+msgid "Sorry, you are not allowed to install plugins on this site."
+msgstr ""
+
+#: acmethemes/admin-notice/class-admin-notice-handler.php:296
+msgid "Unable to connect to the filesystem. Please confirm your credentials."
+msgstr ""
+
+#. Translators: %1$s current user display name.
+#: acmethemes/admin-notice/class-admin-notice-handler.php:386
 #, php-format
-msgid "Get started with %s"
+msgid "Howdy, %1$s! It seems that you have been using this theme for more than 15 days. We hope you are happy with everything that the theme has to offer. If you can spare a minute, please help us by leaving a 5-star review on WordPress.org.  By spreading the love, we can continue to develop new amazing features in the future, for free!"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:69
-#: acmethemes/at-theme-info/class-at-theme-info.php:70
-msgid "Info"
+#: acmethemes/admin-notice/class-admin-notice-handler.php:397
+msgid "Sure"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:497
-#: acmethemes/at-theme-info/class-at-theme-info.php:627
-#: acmethemes/library/tgm/class-tgm-plugin-activation.php:2717
-msgid "Install"
+#: acmethemes/admin-notice/class-admin-notice-handler.php:402
+msgid "Maybe later"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:502
-#: acmethemes/at-theme-info/class-at-theme-info.php:632
-#: acmethemes/library/tgm/class-tgm-plugin-activation.php:2726
-msgid "Activate"
+#: acmethemes/admin-notice/class-admin-notice-handler.php:407
+msgid "I already did"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:508
-#: acmethemes/at-theme-info/class-at-theme-info.php:638
-msgid "Deactivate"
+#: acmethemes/admin-notice/class-admin-notice-handler.php:412
+msgid "Got theme support question?"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:526
-msgid "Hooray! There are no recommended actions for you right now."
-msgstr ""
-
-#: acmethemes/at-theme-info/class-at-theme-info.php:527
-msgid "Show All Recommended Actions"
-msgstr ""
-
-#: acmethemes/at-theme-info/class-at-theme-info.php:693
-msgid "Download"
-msgstr ""
-
-#: acmethemes/at-theme-info/class-at-theme-info.php:696
-msgid "Live Preview"
-msgstr ""
-
-#. Theme Name of the plugin/theme
-#: acmethemes/at-theme-info/class-at-theme-info.php:836
-msgid "Corporate Plus"
-msgstr ""
-
-#: acmethemes/at-theme-info/class-at-theme-info.php:837
-#: acmethemes/customizer/customizer-pro/class-customize.php:76
-msgid "Corporate Plus Pro"
-msgstr ""
-
-#: acmethemes/at-theme-info/class-at-theme-info.php:1009
-#: acmethemes/at-theme-info/class-at-theme-info.php:1012
+#: acmethemes/at-theme-info/class-at-theme-info.php:43
+#: acmethemes/at-theme-info/class-at-theme-info.php:46
 msgid "Corporate Plus Info"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1015
+#: acmethemes/at-theme-info/class-at-theme-info.php:49
 #, php-format
 msgid "Welcome to %s - "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1018
+#: acmethemes/at-theme-info/class-at-theme-info.php:52
 #, php-format
-msgid ""
-"%s is now installed and ready to use. We hope the following information will "
-"help you. If you want to ask any query or just want to say hello, you can "
-"always contact us. We hope you enjoy it! "
+msgid "%s is now installed and ready to use. We hope the following information will help you. If you want to ask any query or just want to say hello, you can always contact us. We hope you enjoy it! "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1025
+#: acmethemes/at-theme-info/class-at-theme-info.php:59
 msgid "Theme Details"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1029
+#: acmethemes/at-theme-info/class-at-theme-info.php:63
 msgid "View Demo"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1033
-#: acmethemes/at-theme-info/class-at-theme-info.php:1228
+#: acmethemes/at-theme-info/class-at-theme-info.php:67
+#: acmethemes/at-theme-info/class-at-theme-info.php:262
 msgid "View Pro Version"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1037
+#: acmethemes/at-theme-info/class-at-theme-info.php:71
 msgid "Rate This Theme"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1057
+#: acmethemes/at-theme-info/class-at-theme-info.php:91
 msgid "Getting Started"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1058
+#: acmethemes/at-theme-info/class-at-theme-info.php:92
 msgid "Recommended Actions"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1059
+#: acmethemes/at-theme-info/class-at-theme-info.php:93
 msgid "Useful Plugins"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1060
+#: acmethemes/at-theme-info/class-at-theme-info.php:94
 msgid "Support"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1061
+#: acmethemes/at-theme-info/class-at-theme-info.php:95
 msgid "Changelog"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1062
+#: acmethemes/at-theme-info/class-at-theme-info.php:96
 msgid "FAQ"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1063
+#: acmethemes/at-theme-info/class-at-theme-info.php:97
 msgid "Free VS PRO"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1069
+#: acmethemes/at-theme-info/class-at-theme-info.php:103
 msgid "Step 1 : Read full documentation"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1070
-#: acmethemes/at-theme-info/class-at-theme-info.php:1218
-msgid ""
-"Please check our full documentation for detailed information on how to Setup "
-"and Use Corporate Plus."
+#: acmethemes/at-theme-info/class-at-theme-info.php:104
+#: acmethemes/at-theme-info/class-at-theme-info.php:252
+msgid "Please check our full documentation for detailed information on how to Setup and Use Corporate Plus."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1071
-#: acmethemes/at-theme-info/class-at-theme-info.php:1216
+#: acmethemes/at-theme-info/class-at-theme-info.php:105
+#: acmethemes/at-theme-info/class-at-theme-info.php:250
 msgid "Documentation"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1078
+#: acmethemes/at-theme-info/class-at-theme-info.php:112
 msgid "Step 2 : Go to Customizer"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1079
-msgid ""
-"All Setting, Theme Options, Widgets and Menus are available via Customize "
-"screen. Have a quick look or start customization!"
+#: acmethemes/at-theme-info/class-at-theme-info.php:113
+msgid "All Setting, Theme Options, Widgets and Menus are available via Customize screen. Have a quick look or start customization!"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1080
+#: acmethemes/at-theme-info/class-at-theme-info.php:114
 msgid "Go to Customizer"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1087
+#: acmethemes/at-theme-info/class-at-theme-info.php:121
 msgid "Step 3: Setting Static Front Page"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1088
-msgid ""
-"Select A static page than Front page and Posts page to enable Slider and "
-"Home Main Content Area"
+#: acmethemes/at-theme-info/class-at-theme-info.php:122
+msgid "Select A static page than Front page and Posts page to enable Slider and Home Main Content Area"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1089
+#: acmethemes/at-theme-info/class-at-theme-info.php:123
 msgid "Static Front Page"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1096
+#: acmethemes/at-theme-info/class-at-theme-info.php:130
 msgid "Step 4 : Setting Featured Section "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1097
-msgid ""
-"Add Feature Image or Unlimited Slides on Feature Section. Please do the Step "
-"3 before this."
+#: acmethemes/at-theme-info/class-at-theme-info.php:131
+msgid "Add Feature Image or Unlimited Slides on Feature Section. Please do the Step 3 before this."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1098
+#: acmethemes/at-theme-info/class-at-theme-info.php:132
 msgid "Featured Section"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1105
+#: acmethemes/at-theme-info/class-at-theme-info.php:139
 msgid "Step 5 : Setting Home Main Content Area "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1106
-msgid ""
-"You can Add, Edit, Remove or Drag, Drop, Reorder widgets on Home Main "
-"Content Area. Please do the Step 3 before this."
+#: acmethemes/at-theme-info/class-at-theme-info.php:140
+msgid "You can Add, Edit, Remove or Drag, Drop, Reorder widgets on Home Main Content Area. Please do the Step 3 before this."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1107
+#: acmethemes/at-theme-info/class-at-theme-info.php:141
 #: acmethemes/sidebar-widget/sidebar.php:29
 msgid "Home Main Content Area"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1118
-msgid "Install Demo Setup"
+#: acmethemes/at-theme-info/class-at-theme-info.php:152
+msgid "Install Gutentor"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1119
+#: acmethemes/at-theme-info/class-at-theme-info.php:153
 #, php-format
-msgid ""
-"For the demo content installation, install the Acme Demo Setup plugin, "
-"download demo content from %1$s here %2$s. Then go to \"Acme Demo Setup\" "
-"and import demo. "
+msgid "Customize everything within default WordPress editor %1$s Gutentor : WordPress Page Builder with Unlimited Possibilities to Design %2$s."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1125
+#: acmethemes/at-theme-info/class-at-theme-info.php:159
 msgid "Setting Static Front Page"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1126
+#: acmethemes/at-theme-info/class-at-theme-info.php:160
 #, php-format
-msgid ""
-"Select A static page than Front page and Posts page to enable Slider and "
-"Home Main Content Area %1$s Static Front Page %2$s "
+msgid "Select A static page than Front page and Posts page to enable Slider and Home Main Content Area %1$s Static Front Page %2$s "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1145
+#: acmethemes/at-theme-info/class-at-theme-info.php:179
 msgid "How to change default slider section text ? "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1147
+#: acmethemes/at-theme-info/class-at-theme-info.php:181
 msgid "Please visit the blog post to know about it."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1148
+#: acmethemes/at-theme-info/class-at-theme-info.php:182
 msgid "Change Slider Text"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1154
+#: acmethemes/at-theme-info/class-at-theme-info.php:188
 msgid "How to Make About Us/Department Section ? "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1156
-#: acmethemes/at-theme-info/class-at-theme-info.php:1166
+#: acmethemes/at-theme-info/class-at-theme-info.php:190
+#: acmethemes/at-theme-info/class-at-theme-info.php:200
 msgid "Please visit the blog post to know more about it."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1157
+#: acmethemes/at-theme-info/class-at-theme-info.php:191
 msgid "About Us Section"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1164
+#: acmethemes/at-theme-info/class-at-theme-info.php:198
 msgid "Hide Corporate Plus by Acme Themes from footer ? "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1167
+#: acmethemes/at-theme-info/class-at-theme-info.php:201
 msgid "Hide credit text on Footer"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1174
+#: acmethemes/at-theme-info/class-at-theme-info.php:208
 msgid "How to make one page site like demo ? "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1176
+#: acmethemes/at-theme-info/class-at-theme-info.php:210
 msgid "Create One page site of Corporate Plus"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1177
+#: acmethemes/at-theme-info/class-at-theme-info.php:211
 msgid "Few Steps for One Page Site"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1184
+#: acmethemes/at-theme-info/class-at-theme-info.php:218
 msgid "How to change the order of slider and other section ? "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1186
+#: acmethemes/at-theme-info/class-at-theme-info.php:220
 msgid "Change the post published date to change the order of the page."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1187
+#: acmethemes/at-theme-info/class-at-theme-info.php:221
 msgid "See this blog post to change the published date"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1194
+#: acmethemes/at-theme-info/class-at-theme-info.php:228
 msgid "Recent Updates of your Site ? "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1196
+#: acmethemes/at-theme-info/class-at-theme-info.php:230
 msgid "Where i can get the recent updates of theme related updates ? "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1197
+#: acmethemes/at-theme-info/class-at-theme-info.php:231
 msgid "Visit our site blog page"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1207
-#: acmethemes/at-theme-info/class-at-theme-info.php:1210
+#: acmethemes/at-theme-info/class-at-theme-info.php:241
+#: acmethemes/at-theme-info/class-at-theme-info.php:244
 msgid "Contact Support"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1209
-msgid ""
-"Got theme support question or found bug? Best place to ask your query is our "
-"dedicated Support forum."
+#: acmethemes/at-theme-info/class-at-theme-info.php:243
+msgid "Got theme support question or found bug? Best place to ask your query is our dedicated Support forum."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1219
+#: acmethemes/at-theme-info/class-at-theme-info.php:253
 msgid "Read full documentation"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1225
+#: acmethemes/at-theme-info/class-at-theme-info.php:259
 msgid "Need more features?"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1227
+#: acmethemes/at-theme-info/class-at-theme-info.php:261
 msgid "Upgrade to PRO version for more exciting features and Priority Support."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1234
+#: acmethemes/at-theme-info/class-at-theme-info.php:268
 msgid "Got sales related question?"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1236
+#: acmethemes/at-theme-info/class-at-theme-info.php:270
 msgid "Have any query before purchase, you are more than welcome to ask."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1237
+#: acmethemes/at-theme-info/class-at-theme-info.php:271
 msgid "Pre-sale Question?"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1243
-#: acmethemes/at-theme-info/class-at-theme-info.php:1246
+#: acmethemes/at-theme-info/class-at-theme-info.php:277
+#: acmethemes/at-theme-info/class-at-theme-info.php:280
 msgid "Customization Request"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1245
+#: acmethemes/at-theme-info/class-at-theme-info.php:279
 msgid "Needed any customization for the theme, you can request from here."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1252
+#: acmethemes/at-theme-info/class-at-theme-info.php:286
 msgid "Build a page with a drag-and-drop content builder"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1254
-msgid ""
-"Install the plugin Page Builder by SiteOrigin from Useful Plugins and start "
-"to create creative content on page and post."
+#: acmethemes/at-theme-info/class-at-theme-info.php:288
+msgid "Install the plugin Page Builder by SiteOrigin from Useful Plugins and start to create creative content on page and post."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1255
+#: acmethemes/at-theme-info/class-at-theme-info.php:289
 msgid "Install Plugin"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1265
+#: acmethemes/at-theme-info/class-at-theme-info.php:299
 msgid "Custom Widgets"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1266
+#: acmethemes/at-theme-info/class-at-theme-info.php:300
 msgid "All added custom widgets are ready for page builder plugin"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1267
+#: acmethemes/at-theme-info/class-at-theme-info.php:301
 msgid "5+ Available"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1268
+#: acmethemes/at-theme-info/class-at-theme-info.php:302
 msgid "12+ Available"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1271
+#: acmethemes/at-theme-info/class-at-theme-info.php:305
 msgid "Widget Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1272
+#: acmethemes/at-theme-info/class-at-theme-info.php:306
 msgid "Every widgets have multiple options to customize section"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1273
-#: acmethemes/at-theme-info/class-at-theme-info.php:1291
-#: acmethemes/at-theme-info/class-at-theme-info.php:1297
-#: acmethemes/at-theme-info/class-at-theme-info.php:1309
-#: acmethemes/at-theme-info/class-at-theme-info.php:1327
-#: acmethemes/at-theme-info/class-at-theme-info.php:1333
-#: acmethemes/at-theme-info/class-at-theme-info.php:1345
-#: acmethemes/at-theme-info/class-at-theme-info.php:1417
+#: acmethemes/at-theme-info/class-at-theme-info.php:307
+#: acmethemes/at-theme-info/class-at-theme-info.php:325
+#: acmethemes/at-theme-info/class-at-theme-info.php:331
+#: acmethemes/at-theme-info/class-at-theme-info.php:343
+#: acmethemes/at-theme-info/class-at-theme-info.php:361
+#: acmethemes/at-theme-info/class-at-theme-info.php:367
+#: acmethemes/at-theme-info/class-at-theme-info.php:379
+#: acmethemes/at-theme-info/class-at-theme-info.php:451
 msgid "Limited"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1274
-#: acmethemes/at-theme-info/class-at-theme-info.php:1292
-#: acmethemes/at-theme-info/class-at-theme-info.php:1298
-#: acmethemes/at-theme-info/class-at-theme-info.php:1310
-#: acmethemes/at-theme-info/class-at-theme-info.php:1334
-#: acmethemes/at-theme-info/class-at-theme-info.php:1346
-#: acmethemes/at-theme-info/class-at-theme-info.php:1370
-#: acmethemes/at-theme-info/class-at-theme-info.php:1376
-#: acmethemes/at-theme-info/class-at-theme-info.php:1418
+#: acmethemes/at-theme-info/class-at-theme-info.php:308
+#: acmethemes/at-theme-info/class-at-theme-info.php:326
+#: acmethemes/at-theme-info/class-at-theme-info.php:332
+#: acmethemes/at-theme-info/class-at-theme-info.php:344
+#: acmethemes/at-theme-info/class-at-theme-info.php:368
+#: acmethemes/at-theme-info/class-at-theme-info.php:380
+#: acmethemes/at-theme-info/class-at-theme-info.php:404
+#: acmethemes/at-theme-info/class-at-theme-info.php:410
+#: acmethemes/at-theme-info/class-at-theme-info.php:452
 msgid "Multiple Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1277
+#: acmethemes/at-theme-info/class-at-theme-info.php:311
 msgid "Google Fonts"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1278
+#: acmethemes/at-theme-info/class-at-theme-info.php:312
 msgid "Google fonts options for changing the overall site fonts "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1280
+#: acmethemes/at-theme-info/class-at-theme-info.php:314
 msgid "100 +"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1283
+#: acmethemes/at-theme-info/class-at-theme-info.php:317
 msgid "Color Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1284
+#: acmethemes/at-theme-info/class-at-theme-info.php:318
 msgid "Color options for changing overall site colors, Contat us"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1285
+#: acmethemes/at-theme-info/class-at-theme-info.php:319
 #: acmethemes/sidebar-widget/acme-about.php:15
 #: acmethemes/sidebar-widget/acme-col-posts.php:15
 #: acmethemes/sidebar-widget/acme-service.php:15
 msgid "2"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1286
+#: acmethemes/at-theme-info/class-at-theme-info.php:320
 msgid "Unlimited"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1289
+#: acmethemes/at-theme-info/class-at-theme-info.php:323
 #: acmethemes/customizer/header-options/header-panel.php:7
 msgid "Header Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1290
+#: acmethemes/at-theme-info/class-at-theme-info.php:324
 msgid "Customze the header section as your need."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1295
+#: acmethemes/at-theme-info/class-at-theme-info.php:329
 #: acmethemes/customizer/header-options/menu-option.php:7
 msgid "Menu Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1296
-msgid ""
-"Lots of menu options are available to manage the menu section. Appearance > "
-"Menus"
+#: acmethemes/at-theme-info/class-at-theme-info.php:330
+msgid "Lots of menu options are available to manage the menu section. Appearance > Menus"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1301
+#: acmethemes/at-theme-info/class-at-theme-info.php:335
 msgid "Featured Selection"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1302
+#: acmethemes/at-theme-info/class-at-theme-info.php:336
 msgid "This is slider section. Check every options there"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1303
+#: acmethemes/at-theme-info/class-at-theme-info.php:337
 msgid "Parent/Child Page"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1304
+#: acmethemes/at-theme-info/class-at-theme-info.php:338
 msgid "Page, Post, Category, And Custom"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1307
+#: acmethemes/at-theme-info/class-at-theme-info.php:341
 #: acmethemes/customizer/feature-section/feature-panel.php:7
 msgid "Featured Section Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1308
+#: acmethemes/at-theme-info/class-at-theme-info.php:342
 msgid "Options to manage the sliders"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1313
+#: acmethemes/at-theme-info/class-at-theme-info.php:347
 msgid "Animation Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1314
+#: acmethemes/at-theme-info/class-at-theme-info.php:348
 msgid "Options to manage the animation effect"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1315
-#: acmethemes/at-theme-info/class-at-theme-info.php:1321
+#: acmethemes/at-theme-info/class-at-theme-info.php:349
+#: acmethemes/at-theme-info/class-at-theme-info.php:355
 msgid "No"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1316
-#: acmethemes/at-theme-info/class-at-theme-info.php:1352
-#: acmethemes/at-theme-info/class-at-theme-info.php:1358
-#: acmethemes/at-theme-info/class-at-theme-info.php:1369
+#: acmethemes/at-theme-info/class-at-theme-info.php:350
+#: acmethemes/at-theme-info/class-at-theme-info.php:386
+#: acmethemes/at-theme-info/class-at-theme-info.php:392
+#: acmethemes/at-theme-info/class-at-theme-info.php:403
 msgid "Enable/Disable"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1319
+#: acmethemes/at-theme-info/class-at-theme-info.php:353
 msgid "Intro Loader Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1320
+#: acmethemes/at-theme-info/class-at-theme-info.php:354
 msgid "Options to manage the Loader before the site load"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1322
+#: acmethemes/at-theme-info/class-at-theme-info.php:356
 msgid "Yes/Multiple Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1325
+#: acmethemes/at-theme-info/class-at-theme-info.php:359
 msgid "Blog/Archive Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1326
-msgid ""
-"Various Options are available for the blog and archive page management. "
-"Check on Appearance > Customize > Layout/Design Options."
+#: acmethemes/at-theme-info/class-at-theme-info.php:360
+msgid "Various Options are available for the blog and archive page management. Check on Appearance > Customize > Layout/Design Options."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1328
+#: acmethemes/at-theme-info/class-at-theme-info.php:362
 msgid "Manage Every Entity"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1331
+#: acmethemes/at-theme-info/class-at-theme-info.php:365
 #: acmethemes/customizer/footer-options/footer-panel.php:7
 msgid "Footer Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1332
+#: acmethemes/at-theme-info/class-at-theme-info.php:366
 msgid "Manage the every entity related to footer section."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1337
-#: acmethemes/at-theme-info/class-at-theme-info.php:1373
+#: acmethemes/at-theme-info/class-at-theme-info.php:371
+#: acmethemes/at-theme-info/class-at-theme-info.php:407
 msgid "Author Info Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1338
+#: acmethemes/at-theme-info/class-at-theme-info.php:372
 msgid "Options to manage author section on single and archive page"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1343
+#: acmethemes/at-theme-info/class-at-theme-info.php:377
 #: acmethemes/customizer/footer-options/social-options.php:7
 msgid "Social Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1344
-msgid ""
-"Options to manage the social icons like facebook, instagram, linkedin etc."
+#: acmethemes/at-theme-info/class-at-theme-info.php:378
+msgid "Options to manage the social icons like facebook, instagram, linkedin etc."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1349
+#: acmethemes/at-theme-info/class-at-theme-info.php:383
 msgid "Theme Credit Link"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1350
+#: acmethemes/at-theme-info/class-at-theme-info.php:384
 msgid "Options to disable to Powered by text on footer."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1351
+#: acmethemes/at-theme-info/class-at-theme-info.php:385
 msgid "No Options To Disable"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1355
+#: acmethemes/at-theme-info/class-at-theme-info.php:389
 msgid "Own Credit Link"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1356
+#: acmethemes/at-theme-info/class-at-theme-info.php:390
 msgid "Write your own credit text."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1361
+#: acmethemes/at-theme-info/class-at-theme-info.php:395
 msgid "Social Icons"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1362
+#: acmethemes/at-theme-info/class-at-theme-info.php:396
 msgid "Enter the URL for social icons. "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1363
+#: acmethemes/at-theme-info/class-at-theme-info.php:397
 msgid "4 +"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1364
+#: acmethemes/at-theme-info/class-at-theme-info.php:398
 msgid "Available Mostly Used"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1367
+#: acmethemes/at-theme-info/class-at-theme-info.php:401
 msgid "Related Post Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1368
+#: acmethemes/at-theme-info/class-at-theme-info.php:402
 msgid "Related post will appear on single post of each blog article"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1374
+#: acmethemes/at-theme-info/class-at-theme-info.php:408
 msgid "This will appear on single page and archive page of that author."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1375
-#: acmethemes/at-theme-info/class-at-theme-info.php:1387
+#: acmethemes/at-theme-info/class-at-theme-info.php:409
+#: acmethemes/at-theme-info/class-at-theme-info.php:421
 msgid "Default"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1379
+#: acmethemes/at-theme-info/class-at-theme-info.php:413
 msgid "Feature Image Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1380
+#: acmethemes/at-theme-info/class-at-theme-info.php:414
 msgid "Featured image options for the single page and post."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1382
+#: acmethemes/at-theme-info/class-at-theme-info.php:416
 msgid "Manage As Your Need"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1385
+#: acmethemes/at-theme-info/class-at-theme-info.php:419
 msgid "Navigation Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1386
-msgid ""
-"Post Navigation means, previous post and next post. Check on single post."
+#: acmethemes/at-theme-info/class-at-theme-info.php:420
+msgid "Post Navigation means, previous post and next post. Check on single post."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1388
-#: acmethemes/at-theme-info/class-at-theme-info.php:1406
+#: acmethemes/at-theme-info/class-at-theme-info.php:422
+#: acmethemes/at-theme-info/class-at-theme-info.php:440
 msgid "Advanced"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1391
+#: acmethemes/at-theme-info/class-at-theme-info.php:425
 msgid "Post Comment Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1392
+#: acmethemes/at-theme-info/class-at-theme-info.php:426
 msgid "Manage the comment section on single post."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1394
+#: acmethemes/at-theme-info/class-at-theme-info.php:428
 msgid "Options Available"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1397
+#: acmethemes/at-theme-info/class-at-theme-info.php:431
 msgid "Show/Hide Comment"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1398
+#: acmethemes/at-theme-info/class-at-theme-info.php:432
 msgid "Options to show hide comments on page and post."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1403
+#: acmethemes/at-theme-info/class-at-theme-info.php:437
 msgid "Breadcrumb"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1404
+#: acmethemes/at-theme-info/class-at-theme-info.php:438
 msgid "Advanced options for manage the Breadcrumb."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1409
+#: acmethemes/at-theme-info/class-at-theme-info.php:443
 msgid "Video Post On Featured"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1410
+#: acmethemes/at-theme-info/class-at-theme-info.php:444
 msgid "Create your video post easily from Youtube and Vimeo video."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1412
+#: acmethemes/at-theme-info/class-at-theme-info.php:446
 msgid "Add Own Video On Featured"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1415
+#: acmethemes/at-theme-info/class-at-theme-info.php:449
 msgid "Single Post Options"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1416
+#: acmethemes/at-theme-info/class-at-theme-info.php:450
 msgid "Manage every entity of single post."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1421
+#: acmethemes/at-theme-info/class-at-theme-info.php:455
 msgid "Sidebars"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1422
-msgid ""
-"Global and Individual sidebars are available. You can easily orveride it "
-"from single page/post."
+#: acmethemes/at-theme-info/class-at-theme-info.php:456
+msgid "Global and Individual sidebars are available. You can easily orveride it from single page/post."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1424
+#: acmethemes/at-theme-info/class-at-theme-info.php:458
 msgid "Global And Individuals"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1427
+#: acmethemes/at-theme-info/class-at-theme-info.php:461
 msgid "WooCommerce"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1428
+#: acmethemes/at-theme-info/class-at-theme-info.php:462
 msgid "Create WooCommerce shop easily with the help of WooCommerce plugin."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1433
+#: acmethemes/at-theme-info/class-at-theme-info.php:467
 msgid "Translation"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1434
+#: acmethemes/at-theme-info/class-at-theme-info.php:468
 msgid "Both theme are translation ready."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1439
+#: acmethemes/at-theme-info/class-at-theme-info.php:473
 msgid "SEO"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1440
+#: acmethemes/at-theme-info/class-at-theme-info.php:474
 msgid "Developed with high skilled SEO tools."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1445
+#: acmethemes/at-theme-info/class-at-theme-info.php:479
 msgid "Widget Area On Footer"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1446
+#: acmethemes/at-theme-info/class-at-theme-info.php:480
 msgid "Change the number of footers on footer area as you need."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1447
+#: acmethemes/at-theme-info/class-at-theme-info.php:481
 msgid "3 "
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1448
+#: acmethemes/at-theme-info/class-at-theme-info.php:482
 msgid "Choose On Need"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1451
+#: acmethemes/at-theme-info/class-at-theme-info.php:485
 msgid "Support Forum"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1452
-msgid ""
-"Highly dedicated support team are assigned for your help. Try this today."
+#: acmethemes/at-theme-info/class-at-theme-info.php:486
+msgid "Highly dedicated support team are assigned for your help. Try this today."
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1453
+#: acmethemes/at-theme-info/class-at-theme-info.php:487
 msgid "Second"
 msgstr ""
 
-#: acmethemes/at-theme-info/class-at-theme-info.php:1454
+#: acmethemes/at-theme-info/class-at-theme-info.php:488
 msgid "Dedicated With High Priority"
 msgstr ""
 
-#: acmethemes/core.php:55
+#: acmethemes/at-theme-info/class-at-theme-info.php:622
+#: acmethemes/at-theme-info/class-at-theme-info.php:623
+msgid "Info"
+msgstr ""
+
+#: acmethemes/at-theme-info/class-at-theme-info.php:686
+#: acmethemes/at-theme-info/class-at-theme-info.php:687
+msgid "Get started with Corporate Plus"
+msgstr ""
+
+#: acmethemes/at-theme-info/class-at-theme-info.php:956
+#: acmethemes/at-theme-info/class-at-theme-info.php:1090
+#: acmethemes/library/tgm/class-tgm-plugin-activation.php:2717
+msgid "Install"
+msgstr ""
+
+#: acmethemes/at-theme-info/class-at-theme-info.php:961
+#: acmethemes/at-theme-info/class-at-theme-info.php:1095
+#: acmethemes/library/tgm/class-tgm-plugin-activation.php:2726
+msgid "Activate"
+msgstr ""
+
+#: acmethemes/at-theme-info/class-at-theme-info.php:967
+#: acmethemes/at-theme-info/class-at-theme-info.php:1101
+msgid "Deactivate"
+msgstr ""
+
+#: acmethemes/at-theme-info/class-at-theme-info.php:984
+msgid "Hooray! There are no recommended actions for you right now."
+msgstr ""
+
+#: acmethemes/at-theme-info/class-at-theme-info.php:985
+msgid "Show All Recommended Actions"
+msgstr ""
+
+#: acmethemes/at-theme-info/class-at-theme-info.php:1076
+msgid "|"
+msgstr ""
+
+#: acmethemes/at-theme-info/class-at-theme-info.php:1081
+msgid "Active:"
+msgstr ""
+
+#: acmethemes/at-theme-info/class-at-theme-info.php:1157
+msgid "Download"
+msgstr ""
+
+#: acmethemes/at-theme-info/class-at-theme-info.php:1160
+msgid "Live Preview"
+msgstr ""
+
+#: acmethemes/at-theme-info/class-at-theme-info.php:1303
+#: acmethemes/customizer/customizer-pro/class-customize.php:76
+msgid "Corporate Plus Pro"
+msgstr ""
+
+#: acmethemes/core.php:59
 msgid "Primary"
 msgstr ""
 
-#: acmethemes/core.php:56
+#: acmethemes/core.php:60
 msgid "One Page Menu for Front Page"
 msgstr ""
 
-#: acmethemes/core/template-tags.php:49 acmethemes/core/template-tags.php:55
+#. translators: used between list items, there is a space after the comma
+#: acmethemes/core/template-tags.php:49
+#: acmethemes/core/template-tags.php:55
 msgid ", "
 msgstr ""
 
@@ -799,7 +846,9 @@ msgstr ""
 msgid "% Comments"
 msgstr ""
 
-#: acmethemes/core/template-tags.php:71 template-parts/content-page.php:44
+#. translators: %s: Name of current post
+#: acmethemes/core/template-tags.php:71
+#: template-parts/content-page.php:44
 #, php-format
 msgid "Edit %s"
 msgstr ""
@@ -869,24 +918,6 @@ msgstr ""
 msgid "full (original)"
 msgstr ""
 
-#: acmethemes/customizer/customizer-core.php:154
-#: acmethemes/hooks/slider-selection.php:106
-msgid "Know More"
-msgstr ""
-
-#: acmethemes/customizer/customizer-core.php:169
-msgid "&copy; All right reserved 2016"
-msgstr ""
-
-#: acmethemes/customizer/customizer-core.php:186
-msgid "Read More"
-msgstr ""
-
-#: acmethemes/customizer/customizer-core.php:195
-#: acmethemes/customizer/options/search.php:7
-msgid "Search"
-msgstr ""
-
 #: acmethemes/customizer/customizer-pro/class-customize.php:77
 msgid "Upgrade To Pro"
 msgstr ""
@@ -953,9 +984,7 @@ msgid "Hide Front Page Content"
 msgstr ""
 
 #: acmethemes/customizer/design-options/front-page-content.php:20
-msgid ""
-"You may want to hide front page content( Blog or Static page content). Check "
-"this to hide them"
+msgid "You may want to hide front page content( Blog or Static page content). Check this to hide them"
 msgstr ""
 
 #: acmethemes/customizer/design-options/front-page-sidebar-layout.php:7
@@ -979,11 +1008,7 @@ msgstr ""
 
 #: acmethemes/customizer/feature-section/feature-enable.php:20
 #, php-format
-msgid ""
-"Feature section will display on front/home page. Feature Section includes "
-"Feature Slider.%1$s Note : Please go to %2$s \"Static Front Page\"%3$s "
-"setting, Select \"A static page\" then \"Front page\" and \"Posts page\" to "
-"enable it"
+msgid "Feature section will display on front/home page. Feature Section includes Feature Slider.%1$s Note : Please go to %2$s \"Static Front Page\"%3$s setting, Select \"A static page\" then \"Front page\" and \"Posts page\" to enable it"
 msgstr ""
 
 #: acmethemes/customizer/feature-section/feature-panel.php:8
@@ -1000,10 +1025,7 @@ msgstr ""
 
 #: acmethemes/customizer/feature-section/feature-slider.php:21
 #, php-format
-msgid ""
-"Please note that for the Text slider, background image can be set from %1$s "
-"Header-Options -> Header Image, %2$s and for the Full slider, feature image "
-"of page-post will be use for slider image"
+msgid "Please note that for the Text slider, background image can be set from %1$s Header-Options -> Header Image, %2$s and for the Full slider, feature image of page-post will be use for slider image"
 msgstr ""
 
 #: acmethemes/customizer/feature-section/feature-slider.php:35
@@ -1012,10 +1034,7 @@ msgstr ""
 
 #: acmethemes/customizer/feature-section/feature-slider.php:36
 #, php-format
-msgid ""
-"Recommended to write short title, short content/excerpt and use featured "
-"image 1280*610 for the selected page below. If you want to show slider, the "
-"page you selected should have %1$s child pages %2$s"
+msgid "Recommended to write short title, short content/excerpt and use featured image 1280*610 for the selected page below. If you want to show slider, the page you selected should have %1$s child pages %2$s"
 msgstr ""
 
 #: acmethemes/customizer/feature-section/feature-slider.php:50
@@ -1088,9 +1107,7 @@ msgid "Customize your awesome site header "
 msgstr ""
 
 #: acmethemes/customizer/header-options/header-panel.php:21
-msgid ""
-"Applied to the slider background image on home/front page and header images "
-"of inner pages."
+msgid "Applied to the slider background image on home/front page and header images of inner pages."
 msgstr ""
 
 #: acmethemes/customizer/header-options/menu-option.php:18
@@ -1115,6 +1132,11 @@ msgstr ""
 
 #: acmethemes/customizer/options/options-panel.php:8
 msgid "Customize your awesome site with theme options "
+msgstr ""
+
+#: acmethemes/customizer/options/search.php:7
+#: functions.php:73
+msgid "Search"
 msgstr ""
 
 #: acmethemes/customizer/options/search.php:18
@@ -1146,16 +1168,17 @@ msgstr ""
 msgid "WooCommerce Options"
 msgstr ""
 
-#: acmethemes/functions.php:34
+#: acmethemes/functions.php:33
 #, php-format
 msgid "<cite class=\"fn\">%s</cite>"
 msgstr ""
 
-#: acmethemes/functions.php:37
+#: acmethemes/functions.php:36
 msgid "Your comment is awaiting moderation."
 msgstr ""
 
-#: acmethemes/functions.php:45
+#. translators: 1: date, 2: time
+#: acmethemes/functions.php:44
 #, php-format
 msgid "%1$s at %2$s"
 msgstr ""
@@ -1185,34 +1208,33 @@ msgid "Add Comment"
 msgstr ""
 
 #: acmethemes/hooks/comment-forms.php:23
-#, php-format
-msgid "%s Leave a Comment"
+msgid "Leave a Comment"
 msgstr ""
 
-#: acmethemes/hooks/footer.php:78
+#: acmethemes/hooks/footer.php:85
 msgid "https://wordpress.org/"
 msgstr ""
 
-#: acmethemes/hooks/footer.php:78
+#: acmethemes/hooks/footer.php:85
 #, php-format
 msgid "Proudly powered by %s"
 msgstr ""
 
-#: acmethemes/hooks/footer.php:80
+#: acmethemes/hooks/footer.php:87
 #, php-format
 msgid "Theme: %1$s by %2$s"
 msgstr ""
 
-#: acmethemes/hooks/header.php:116
+#: acmethemes/hooks/header.php:110
 msgid "Skip to content"
 msgstr ""
 
-#: acmethemes/hooks/header.php:198
+#: acmethemes/hooks/header.php:195
 #: acmethemes/woocommerce/functions-woocommerce.php:58
 msgid "View your shopping cart"
 msgstr ""
 
-#: acmethemes/hooks/header.php:198
+#: acmethemes/hooks/header.php:195
 #: acmethemes/woocommerce/functions-woocommerce.php:58
 #, php-format
 msgid "%d item"
@@ -1220,108 +1242,116 @@ msgid_plural "%d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: acmethemes/hooks/header.php:200
+#: acmethemes/hooks/header.php:197
 msgid "My Account"
 msgstr ""
 
-#: acmethemes/hooks/header.php:203
+#: acmethemes/hooks/header.php:201
 msgid "Login / Register"
 msgstr ""
 
-#: acmethemes/hooks/slider-selection.php:100
+#: acmethemes/hooks/slider-selection.php:98
 msgid "Welcome to Corporate Plus"
 msgstr ""
 
-#: acmethemes/hooks/slider-selection.php:103
-msgid ""
-"Really Awesome Theme For Your Business-Corporate House or Personal "
-"Freelancing Sites"
+#: acmethemes/hooks/slider-selection.php:101
+msgid "Really Awesome Theme For Your Business-Corporate House or Personal Freelancing Sites"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:264
+#: acmethemes/hooks/slider-selection.php:104
+#: functions.php:32
+msgid "Know More"
+msgstr ""
+
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:269
 msgid "Browse:"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:265
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:270
 msgctxt "breadcrumbs aria label"
 msgid "Breadcrumbs"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:266
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:271
 msgid "Home"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:267
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:272
 msgid "404 Not Found"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:268
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:273
 msgid "Archives"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:270
+#. Translators: %s is the search query.
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:275
 #, php-format
 msgid "Search results for: %s"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:272
+#. Translators: %s is the page number.
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:277
 #, php-format
 msgid "Page %s"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:274
+#. Translators: %s is the page number.
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:279
 #, php-format
 msgid "Comment Page %s"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:276
+#. Translators: Minute archive title. %s is the minute time format.
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:281
 #, php-format
 msgid "Minute %s"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:278
+#. Translators: Weekly archive title. %s is the week date format.
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:283
 #, php-format
 msgid "Week %s"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:738
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:743
 msgctxt "minute and hour archives time format"
 msgid "g:i a"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:755
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:760
 msgctxt "minute archives time format"
 msgid "i"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:772
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:777
 msgctxt "hour archives time format"
 msgid "g a"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:788
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:817
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:844
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:871
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:1211
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:793
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:822
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:849
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:876
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:1216
 msgctxt "yearly archives date format"
 msgid "Y"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:789
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:845
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:1215
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:794
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:850
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:1220
 msgctxt "monthly archives date format"
 msgid "F"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:790
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:1219
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:795
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:1224
 msgctxt "daily archives date format"
 msgid "j"
 msgstr ""
 
-#: acmethemes/library/breadcrumbs/breadcrumbs.php:818
+#: acmethemes/library/breadcrumbs/breadcrumbs.php:823
 msgctxt "weekly archives date format"
 msgid "W"
 msgstr ""
@@ -1334,11 +1364,13 @@ msgstr ""
 msgid "Install Plugins"
 msgstr ""
 
+#. translators: %s: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:330
 #, php-format
 msgid "Installing Plugin: %s"
 msgstr ""
 
+#. translators: %s: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:332
 #, php-format
 msgid "Updating Plugin: %s"
@@ -1348,65 +1380,67 @@ msgstr ""
 msgid "Something went wrong with the plugin API."
 msgstr ""
 
-#: acmethemes/library/tgm/class-tgm-plugin-activation.php:336
+#. translators: 1: plugin name(s).
+#: acmethemes/library/tgm/class-tgm-plugin-activation.php:334
 #, php-format
 msgid "This theme requires the following plugin: %1$s."
 msgid_plural "This theme requires the following plugins: %1$s."
 msgstr[0] ""
 msgstr[1] ""
 
-#: acmethemes/library/tgm/class-tgm-plugin-activation.php:342
+#. translators: 1: plugin name(s).
+#: acmethemes/library/tgm/class-tgm-plugin-activation.php:340
 #, php-format
 msgid "This theme recommends the following plugin: %1$s."
 msgid_plural "This theme recommends the following plugins: %1$s."
 msgstr[0] ""
 msgstr[1] ""
 
-#: acmethemes/library/tgm/class-tgm-plugin-activation.php:348
+#. translators: 1: plugin name(s).
+#: acmethemes/library/tgm/class-tgm-plugin-activation.php:346
 #, php-format
-msgid ""
-"The following plugin needs to be updated to its latest version to ensure "
-"maximum compatibility with this theme: %1$s."
-msgid_plural ""
-"The following plugins need to be updated to their latest version to ensure "
-"maximum compatibility with this theme: %1$s."
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
 msgstr[0] ""
 msgstr[1] ""
 
-#: acmethemes/library/tgm/class-tgm-plugin-activation.php:354
+#. translators: 1: plugin name(s).
+#: acmethemes/library/tgm/class-tgm-plugin-activation.php:352
 #, php-format
 msgid "There is an update available for: %1$s."
 msgid_plural "There are updates available for the following plugins: %1$s."
 msgstr[0] ""
 msgstr[1] ""
 
-#: acmethemes/library/tgm/class-tgm-plugin-activation.php:360
+#. translators: 1: plugin name(s).
+#: acmethemes/library/tgm/class-tgm-plugin-activation.php:358
 #, php-format
 msgid "The following required plugin is currently inactive: %1$s."
 msgid_plural "The following required plugins are currently inactive: %1$s."
 msgstr[0] ""
 msgstr[1] ""
 
-#: acmethemes/library/tgm/class-tgm-plugin-activation.php:366
+#. translators: 1: plugin name(s).
+#: acmethemes/library/tgm/class-tgm-plugin-activation.php:364
 #, php-format
 msgid "The following recommended plugin is currently inactive: %1$s."
 msgid_plural "The following recommended plugins are currently inactive: %1$s."
 msgstr[0] ""
 msgstr[1] ""
 
-#: acmethemes/library/tgm/class-tgm-plugin-activation.php:371
+#: acmethemes/library/tgm/class-tgm-plugin-activation.php:370
 msgid "Begin installing plugin"
 msgid_plural "Begin installing plugins"
 msgstr[0] ""
 msgstr[1] ""
 
-#: acmethemes/library/tgm/class-tgm-plugin-activation.php:376
+#: acmethemes/library/tgm/class-tgm-plugin-activation.php:375
 msgid "Begin updating plugin"
 msgid_plural "Begin updating plugins"
 msgstr[0] ""
 msgstr[1] ""
 
-#: acmethemes/library/tgm/class-tgm-plugin-activation.php:381
+#: acmethemes/library/tgm/class-tgm-plugin-activation.php:380
 msgid "Begin activating plugin"
 msgid_plural "Begin activating plugins"
 msgstr[0] ""
@@ -1435,18 +1469,19 @@ msgid_plural "The following plugins were activated successfully:"
 msgstr[0] ""
 msgstr[1] ""
 
+#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:390
 #, php-format
 msgid "No action taken. Plugin %1$s was already active."
 msgstr ""
 
+#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:392
 #, php-format
-msgid ""
-"Plugin not activated. A higher version of %s is needed for this theme. "
-"Please update the plugin."
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
 msgstr ""
 
+#. translators: 1: dashboard link.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:394
 #, php-format
 msgid "All plugins installed and activated successfully. %1$s"
@@ -1457,9 +1492,7 @@ msgid "Dismiss this notice"
 msgstr ""
 
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:396
-msgid ""
-"There are one or more required or recommended plugins to install, update or "
-"activate."
+msgid "There are one or more required or recommended plugins to install, update or activate."
 msgstr ""
 
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:397
@@ -1475,22 +1508,16 @@ msgid "Update Required"
 msgstr ""
 
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:934
-msgid ""
-"The remote plugin package does not contain a folder with the desired slug "
-"and renaming did not work."
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
 msgstr ""
 
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:934
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:937
-msgid ""
-"Please contact the plugin provider and ask them to package their plugin "
-"according to the WordPress guidelines."
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
 msgstr ""
 
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:937
-msgid ""
-"The remote plugin package consists of more than one file, but the files are "
-"not packaged in a folder."
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
 msgstr ""
 
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:1121
@@ -1499,6 +1526,7 @@ msgctxt "plugin A *and* plugin B"
 msgid "and"
 msgstr ""
 
+#. translators: %s: version number
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:1982
 #, php-format
 msgid "TGMPA v%s"
@@ -1548,12 +1576,14 @@ msgstr ""
 msgid "Update recommended"
 msgstr ""
 
+#. translators: 1: install status, 2: update status
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:2342
 #, php-format
 msgctxt "Install/Update Status"
 msgid "%1$s, %2$s"
 msgstr ""
 
+#. translators: 1: number of plugins.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:2388
 #, php-format
 msgctxt "plugins"
@@ -1562,6 +1592,7 @@ msgid_plural "All <span class=\"count\">(%s)</span>"
 msgstr[0] ""
 msgstr[1] ""
 
+#. translators: 1: number of plugins.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:2392
 #, php-format
 msgid "To Install <span class=\"count\">(%s)</span>"
@@ -1569,6 +1600,7 @@ msgid_plural "To Install <span class=\"count\">(%s)</span>"
 msgstr[0] ""
 msgstr[1] ""
 
+#. translators: 1: number of plugins.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:2396
 #, php-format
 msgid "Update Available <span class=\"count\">(%s)</span>"
@@ -1576,6 +1608,7 @@ msgid_plural "Update Available <span class=\"count\">(%s)</span>"
 msgstr[0] ""
 msgstr[1] ""
 
+#. translators: 1: number of plugins.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:2400
 #, php-format
 msgid "To Activate <span class=\"count\">(%s)</span>"
@@ -1624,16 +1657,19 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
+#. translators: %2$s: plugin name in screen reader markup
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:2603
 #, php-format
 msgid "Install %2$s"
 msgstr ""
 
+#. translators: %2$s: plugin name in screen reader markup
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:2608
 #, php-format
 msgid "Update %2$s"
 msgstr ""
 
+#. translators: %2$s: plugin name in screen reader markup
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:2614
 #, php-format
 msgid "Activate %2$s"
@@ -1675,37 +1711,41 @@ msgstr ""
 msgid "Plugin activation failed."
 msgstr ""
 
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3498
 #, php-format
 msgid "Updating Plugin %1$s (%2$d/%3$d)"
 msgstr ""
 
+#. translators: 1: plugin name, 2: error message.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3501
 #, php-format
 msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
 msgstr ""
 
+#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3503
 #, php-format
 msgid "The installation of %1$s failed."
 msgstr ""
 
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3507
-msgid ""
-"The installation and activation process is starting. This process may take a "
-"while on some hosts, so please be patient."
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
 msgstr ""
 
+#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3509
 #, php-format
 msgid "%1$s installed and activated successfully."
 msgstr ""
 
+#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3509
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3517
 msgid "Show Details"
 msgstr ""
 
+#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3509
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3517
 msgid "Hide Details"
@@ -1715,17 +1755,17 @@ msgstr ""
 msgid "All installations and activations have been completed."
 msgstr ""
 
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3512
 #, php-format
 msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
 msgstr ""
 
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3515
-msgid ""
-"The installation process is starting. This process may take a while on some "
-"hosts, so please be patient."
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
 msgstr ""
 
+#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3517
 #, php-format
 msgid "%1$s installed successfully."
@@ -1735,6 +1775,7 @@ msgstr ""
 msgid "All installations have been completed."
 msgstr ""
 
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3520
 #, php-format
 msgid "Installing Plugin %1$s (%2$d/%3$d)"
@@ -1813,9 +1854,7 @@ msgstr ""
 #: acmethemes/sidebar-widget/acme-contact.php:44
 #: acmethemes/sidebar-widget/acme-featured.php:51
 #: acmethemes/sidebar-widget/acme-service.php:67
-msgid ""
-"Enter a Unique Section ID. You can use this ID in Menu item for enabling One "
-"Page Menu."
+msgid "Enter a Unique Section ID. You can use this ID in Menu item for enabling One Page Menu."
 msgstr ""
 
 #: acmethemes/sidebar-widget/acme-about.php:70
@@ -1831,9 +1870,7 @@ msgid "Select Parent Page For About"
 msgstr ""
 
 #: acmethemes/sidebar-widget/acme-about.php:76
-msgid ""
-"Select parent page and its subpages will display in the frontend. If pages "
-"does not have any subpages, then selected single page will display"
+msgid "Select parent page and its subpages will display in the frontend. If pages does not have any subpages, then selected single page will display"
 msgstr ""
 
 #: acmethemes/sidebar-widget/acme-about.php:84
@@ -1950,9 +1987,7 @@ msgid "Select Page For Service"
 msgstr ""
 
 #: acmethemes/sidebar-widget/acme-service.php:76
-msgid ""
-"Select parent page and its subpages will display in the frontend. If page "
-"does not have any subpages, then selected single page will display"
+msgid "Select parent page and its subpages will display in the frontend. If page does not have any subpages, then selected single page will display"
 msgstr ""
 
 #: acmethemes/sidebar-widget/sidebar.php:9
@@ -1990,13 +2025,15 @@ msgstr ""
 msgid "Footer Column Four"
 msgstr ""
 
+#. translators: %s: post title
 #: comments.php:32
 #, php-format
 msgctxt "comments title"
 msgid "One Thought to &ldquo;%s&rdquo;"
 msgstr ""
 
-#: comments.php:38
+#. translators: 1: number of comments, 2: post title
+#: comments.php:37
 #, php-format
 msgctxt "comments title"
 msgid "%1$s Thought to &ldquo;%2$s&rdquo;"
@@ -2004,20 +2041,31 @@ msgid_plural "%1$s Thoughts to &ldquo;%2$s&rdquo;"
 msgstr[0] ""
 msgstr[1] ""
 
-#: comments.php:52 comments.php:72
+#: comments.php:52
+#: comments.php:72
 msgid "Comment navigation"
 msgstr ""
 
-#: comments.php:55 comments.php:75
+#: comments.php:55
+#: comments.php:75
 msgid "Older Comments"
 msgstr ""
 
-#: comments.php:56 comments.php:76
+#: comments.php:56
+#: comments.php:76
 msgid "Newer Comments"
 msgstr ""
 
 #: comments.php:86
 msgid "Comments are closed."
+msgstr ""
+
+#: functions.php:47
+msgid "&copy; All right reserved 2016"
+msgstr ""
+
+#: functions.php:64
+msgid "Read More"
 msgstr ""
 
 #: search.php:15
@@ -2031,34 +2079,18 @@ msgstr ""
 
 #: template-parts/content-none.php:19
 #, php-format
-msgid ""
-"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
 msgstr ""
 
 #: template-parts/content-none.php:23
-msgid ""
-"Sorry, but nothing matched your search terms. Please try again with some "
-"different keywords."
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
 msgstr ""
 
 #: template-parts/content-none.php:29
-msgid ""
-"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
-"searching can help."
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
 msgstr ""
 
-#: template-parts/content-page.php:33 template-parts/content-single.php:39
+#: template-parts/content-page.php:33
+#: template-parts/content-single.php:39
 msgid "Pages:"
-msgstr ""
-
-#. Theme URI of the plugin/theme
-msgid "https://www.acmethemes.com/themes/corporate-plus"
-msgstr ""
-
-#. Author of the plugin/theme
-msgid "acmethemes"
-msgstr ""
-
-#. Author URI of the plugin/theme
-msgid "https://www.acmethemes.com/"
 msgstr ""

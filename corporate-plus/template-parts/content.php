@@ -45,7 +45,7 @@ $corporate_plus_get_image_sizes_options = $corporate_plus_customizer_all_values[
 			if ( ! empty( $corporate_plus_blog_archive_read_more ) ) {
 				?>
 				<a class="btn btn-primary" href="<?php the_permalink(); ?> ">
-					<?php echo $corporate_plus_blog_archive_read_more; ?>
+					<?php echo esc_html( $corporate_plus_blog_archive_read_more ); ?>
 				</a>
 				<?php
 			}

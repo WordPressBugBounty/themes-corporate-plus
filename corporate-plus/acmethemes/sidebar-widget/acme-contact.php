@@ -38,18 +38,18 @@ if ( ! class_exists( 'Corporate_plus_contact' ) ) {
             $bg_image  = esc_url( $instance['bg_image'] );
             ?>
             <p>
-                <label for="<?php echo $this->get_field_id( 'unique_id' ); ?>"><?php _e( 'Section ID', 'corporate-plus' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'unique_id' ); ?>" name="<?php echo $this->get_field_name( 'unique_id' ); ?>" type="text" value="<?php echo $unique_id; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>"><?php _e( 'Section ID', 'corporate-plus' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'unique_id' ) ); ?>" type="text" value="<?php echo $unique_id; ?>" />
                 <br />
                 <small><?php _e('Enter a Unique Section ID. You can use this ID in Menu item for enabling One Page Menu.','corporate-plus')?></small>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'title' ); ?>"><?php _e( 'Title', 'corporate-plus' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'title' ); ?>" name="<?php echo $this->get_field_name( 'title' ); ?>" type="text" value="<?php echo $title; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>"><?php _e( 'Title', 'corporate-plus' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'title' ) ); ?>" type="text" value="<?php echo $title; ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'shortcode' ); ?>"><?php _e( 'Enter Shortcode', 'corporate-plus' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'shortcode' ); ?>" name="<?php echo $this->get_field_name( 'shortcode' ); ?>" type="text" value="<?php echo $shortcode; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'shortcode' ) ); ?>"><?php _e( 'Enter Shortcode', 'corporate-plus' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'shortcode' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'shortcode' ) ); ?>" type="text" value="<?php echo $shortcode; ?>" />
                 <small>
                     <?php
                     printf( __( 'Download contact form 7 from %1$s here %2$s', 'corporate-plus' ), "<a target='_blank' href='".esc_url( 'https://wordpress.org/plugins/contact-form-7/' )."''>","</a>" );
@@ -57,7 +57,7 @@ if ( ! class_exists( 'Corporate_plus_contact' ) ) {
                 </small>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id('bg_image'); ?>">
+                <label for="<?php echo esc_attr( $this->get_field_id( 'bg_image' ) ); ?>">
                     <?php _e( 'Select Background Image', 'corporate-plus' ); ?>
                 </label>
                 <?php
@@ -66,10 +66,10 @@ if ( ! class_exists( 'Corporate_plus_contact' ) ) {
                     $corporate_plus_display_none = ' style="display:none;" ';
                 }
                 ?>
-                <span class="img-preview-wrap" <?php echo $corporate_plus_display_none; ?>>
+                <span class="img-preview-wrap" <?php echo esc_attr( $corporate_plus_display_none ); ?>>
                     <img class="widefat" src="<?php echo esc_url( $bg_image ); ?>" alt="<?php _e( 'Image preview', 'corporate-plus' ); ?>"  />
                 </span><!-- .ad-preview-wrap -->
-                <input type="text" class="widefat" name="<?php echo $this->get_field_name('bg_image'); ?>" id="<?php echo $this->get_field_id('bg_image'); ?>" value="<?php echo esc_url( $bg_image ); ?>" />
+                <input type="text" class="widefat" name="<?php echo esc_attr( $this->get_field_name( 'bg_image' ) ); ?>" id="<?php echo esc_attr( $this->get_field_id( 'bg_image' ) ); ?>" value="<?php echo esc_url( $bg_image ); ?>" />
                 <input type="button" value="<?php _e( 'Upload Image', 'corporate-plus' ); ?>" class="button media-image-upload" data-title="<?php _e( 'Select Ad Image','corporate-plus'); ?>" data-button="<?php _e( 'Select Ad Image','corporate-plus'); ?>"/>
                 <input type="button" value="<?php _e( 'Remove Image', 'corporate-plus' ); ?>" class="button media-image-remove" />
             </p>
@@ -131,8 +131,8 @@ if ( ! class_exists( 'Corporate_plus_contact' ) ) {
             }
             echo $args['before_widget'];
             ?>
-            <section id="<?php echo $unique_id;?>">
-                <div class="featured-section at-parallax contact-form" style="<?php echo $bg_image_style; ?>">
+            <section id="<?php echo esc_attr( $unique_id ); ?>">
+                <div class="featured-section at-parallax contact-form" style="<?php echo esc_attr( $bg_image_style ); ?>">
                     <div class="at-overlay">
                         <div class="container">
                             <div class="main-title <?php echo esc_attr( $init_animate_title ); ?>">

@@ -20,7 +20,7 @@ if ( !function_exists('corporate_plus_alter_comment_form') ) :
         $form['comment_field'] = '<p class="comment-form-comment"><label for="comment"></label> <textarea id="comment" name="comment" placeholder="'.esc_attr__( 'Comment', 'corporate-plus' ).'" cols="45" rows="8" aria-required="true"></textarea></p>';
         $form['comment_notes_before'] = '';
         $form['label_submit'] = esc_attr__( 'Add Comment', 'corporate-plus' );
-        $form['title_reply'] = sprintf( esc_attr__( '%s Leave a Comment', 'corporate-plus' ), '<span></span>' );
+        $form['title_reply'] = '<span></span> ' . esc_html__( 'Leave a Comment', 'corporate-plus' );
 
         return $form;
     }
