@@ -2,41 +2,41 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Corporate Plus 4.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/corporate-plus\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-07-16T12:26:37+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-10T15:45:46+00:00\n"
+"Project-Id-Version: Corporate Plus 4.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/corporate-plus\n"
 "X-Domain: corporate-plus\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Theme Name of the theme
-#: style.css
+#: style.css:2
 #: acmethemes/at-theme-info/class-at-theme-info.php:1302
 msgid "Corporate Plus"
 msgstr ""
 
 #. Theme URI of the theme
-#: style.css
+#: style.css:3
 msgid "https://www.acmethemes.com/themes/corporate-plus"
 msgstr ""
 
 #. Description of the theme
-#: style.css
+#: style.css:6
 msgid "Corporate Plus is a professional-looking multi-purpose WordPress theme. It is a simple, attractive and responsive theme with lots of theme options which helps the user to easily customize the theme.  Corporate plus theme is also a one-page ready theme, you can easily design this theme on one-page sites too. It includes unique slider section, about section, service section, parallax section, blog section and contact section. Besides, this theme has footer widgets, full screen and responsive slider, sticky menu and many more. Corporate Plus is WooCommerce compatible theme, now you can easily sell your products online. This theme is fully widgetized, so it is easier to operate. If you want to head start by installing demo content it is available through Acme Demo Setup plugin. The code/setup is easy to customize and extend by various hooks offered in the build. This is the ideal WordPress theme for anyone looking to spice-up their site. This theme is child theme ready, cross-browser compatible, responsive and SEO friendly theme.  Support Forum: https://www.acmethemes.com/supports/ Demo: http://www.demo.acmethemes.com/corporate-plus/"
 msgstr ""
 
 #. Author of the theme
-#: style.css
+#: style.css:4
 msgid "acmethemes"
 msgstr ""
 
 #. Author URI of the theme
-#: style.css
+#: style.css:5
 msgid "https://www.acmethemes.com/"
 msgstr ""
 
@@ -1739,13 +1739,11 @@ msgstr ""
 msgid "%1$s installed and activated successfully."
 msgstr ""
 
-#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3509
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3517
 msgid "Show Details"
 msgstr ""
 
-#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3509
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3517
 msgid "Hide Details"
